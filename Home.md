@@ -43,29 +43,30 @@ They can be defined either as an integer,
         "x_offset": -20,  
         "y_offset": 22  
       }
+    ]
 ```
 
 as an array of integers
 ```
       "slot_modifiers": [  
-      {  
-        "slots": [1,2,3,4],  
-        "x_offset": 27,  
-        "y_offset": -11  
-      }
-    ]
+        {  
+          "slots": [1,2,3,4],  
+          "x_offset": 27,  
+           "y_offset": -11  
+        }
+      ]
 ```
 or as a string formatted as "[slot]->[slot]".
 ```
     "slot_modifiers": [  
-      {
-        "slots": "5->8",  
-        "x_offset": 36,  
-        "y_offset": -1,  
-        "color": "#696969",  
-        "color2": "#tf67hj"  
-      }
-    ]
+        {
+          "slots": "5->8",  
+          "x_offset": 36,  
+          "y_offset": -1,  
+          "color": "#696969",  
+          "color2": "#tf67hj"  
+        }
+      ]
 ```
 The specified slots' locations can be modified using "x_offset" and "y_offset" with an integer.  
 Their hover color can be changed using "color", "color2" and the #hexcode as a string.
