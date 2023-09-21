@@ -17,3 +17,9 @@ If the "target_type" is set to "menu_id", you will need to use one of the predef
     "target_type": "menu_id",  
     "target": "generic_9x6"
 ```
+
+When using "screen_title" as your "target_type" you can either use translation strings or the screen name shown ingame as the "target".
+```
+    "target_type": "screen_title",  
+    "target": "container.enderchest"
+```
