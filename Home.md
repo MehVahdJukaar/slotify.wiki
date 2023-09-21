@@ -33,7 +33,7 @@ Do note that "screen_title" takes priority when layered with "menu_id"
 
 ### "slot_modifiers"
 Slot modifiers can be used to tweak the position of the specified GUI's slots on screen.  
-The slots numbers are the ones vanilla minecraft assigns each slot, for figuring out which slot has which number, you can use [this website](https://wiki.vg/Inventory)
+The slot numbers are the ones are assigned to each slot, for figuring out which slot has which number, you can use [this website](https://wiki.vg/Inventory)
 
 They can be defined either as an integer,
 ```
