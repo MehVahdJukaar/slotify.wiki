@@ -31,6 +31,6 @@ The "target_type" "screen_class" refers to specific screen classes and needs the
 ```
 Do note that "screen_title" takes priority when layered with "menu_id"
 
-###"slot_modifiers"
+### "slot_modifiers"
 Slot modifiers can be used to tweak the position of the specified GUI's slots on screen.
    
