@@ -32,7 +32,7 @@ The "target_type" "screen_class" refers to specific screen classes and needs the
 Do note that "screen_title" takes priority when layered with "menu_id"
 
 ### "slot_modifiers"
-Slot modifiers can be used to tweak the position of the specified GUI's slots on screen.
+Slot modifiers can be used to tweak the position of the specified GUI's slots on screen. The slots numbers are the ones vanilla minecraft assigns each slot, forfiguring out which slot has which number, you can use [this website](https://wiki.vg/Inventory)
 They can be defined either as an integer,
 ```
     "slot_modifiers": [  
@@ -63,3 +63,13 @@ or as a string formatted as "[slot]->[slot]".
 ```
 The specified slots' locations can be modified using "x_offset" and "y_offset" with an integer.\
 Their hover color can be changed using "color", "color2" and the #hexcode as a string.
+
+The "special_offsets" currently only includes "player" (the survival inventory player model), which can be modified in the same way as slots (excluding color).
+```
+    "special_offsets": {  
+    "player": {  
+      "x_offset": 35,  
+      "y_offset": 0  
+      }  
+    }
+```
