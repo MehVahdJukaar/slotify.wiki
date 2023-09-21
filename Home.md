@@ -12,7 +12,7 @@ The "target" defines which GUI is being targeted, when "menu_class" is the targe
     "target": "net.minecraft.class_1723"
 ```
 
-If the "target_type" is set to "menu_id", you will need to use one of the predefined GUI names as the "target", the full list can be found further down.
+If the "target_type" is set to "menu_id", you will need to use one of the predefined GUI names as the "target", the full list can be found [further down]().
 ```
     "target_type": "menu_id",  
     "target": "generic_9x6"
