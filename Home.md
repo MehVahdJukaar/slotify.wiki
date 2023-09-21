@@ -51,4 +51,15 @@ as an array of integers
       "y_offset": -11  
     }
 ```
-or asastring formatted as "
+or as a string formatted as "[slot]->[slot]".
+```
+    {
+      "slots": "5->8",  
+      "x_offset": 36,  
+      "y_offset": -1,  
+      "color": "#696969",  
+      "color2": "#tf67hj"  
+    }
+```
+The specified slots' locations can be modified using "x_offset" and "y_offset" with an integer.\
+Their hover color can be changed using "color", "color2" and the #hexcode as a string.
