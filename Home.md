@@ -1,3 +1,3 @@
-Welcome to the slotify wiki!
+### Welcome to the slotify wiki!
 
 # Example Datapack
