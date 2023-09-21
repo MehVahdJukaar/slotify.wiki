@@ -9,25 +9,25 @@ The "target_type" can either be "menu_class", "menu_id", "screen_title" or "scre
 The "target" defines which GUI is being targeted, when "menu_class" is the target type, you will need an obfuscated class path.
 ```
     "target_type": "menu_class",  
-      "target": "net.minecraft.class_1723"
+    "target": "net.minecraft.class_1723"
 ```
 
 If the "target_type" is set to "menu_id", you will need to use one of the predefined GUI names as the "target", the full list can be found [further down](https://github.com/MehVahdJukaar/slotify/wiki#menu_id-target-list).
 ```
     "target_type": "menu_id",  
-      "target": "generic_9x6"
+    "target": "generic_9x6"
 ```
 
 When using "screen_title" as your "target_type" you can either use translation strings or the screen name shown ingame as the "target".
 ```
     "target_type": "screen_title",  
-      "target": "container.enderchest"
+    "target": "container.enderchest"
 ```
 
 The "target_type" "screen_class" refers to specific screen classes and needs the screen class name as the "target".
 ```
     "target_type": "screen_class",  
-      "target": "net.minecraft.client.gui.screen.inventory.SignEditScreen"
+    "target": "net.minecraft.client.gui.screen.inventory.SignEditScreen"
 ```
 Do note that "screen_title" takes priority when layered with "menu_id"
 
