@@ -100,25 +100,90 @@ Widget modifiers let you customize buttons such as the 'sign' button in the book
 These are used to target the buttons upper left corner, the coordinates are measured in pixels, originating from the center of the screen.
 ```
     "widget_modifiers": [  
-      "target_x": 2,  
-      "target_y": 2  
+      {
+        "target_x": 2,  
+        "target_y": 2  
+      }  
     ]
 ```
 "target_message" is used to select the specific Button with this label.
 ```
     [  
+      {  
       "target_message": "done 
+      }  
     ]
 ```
 "target_width" is used to specify the size of the targeted button.
 ```
     [  
+      {  
       "target_width": 4  
+      }  
     ]
 ```
 "target_class_name" specifies the targeted button via class names.
 ```
     [  
+      {  
       "target_class_name": "Button"   
+      }  
     ]
 ```
+"x_offset" and "y_offset" are used to offset the targeted button like slots.
+```
+    [  
+      {  
+      "x_offset": 5,  
+      "y_offset": 4  
+      }   
+    ]
+```
+"width_increment" modifies the width of the targeted button.
+```
+    [  
+      {  
+      "width_increment": 4  
+      }   
+    ]
+```
+
+### "title_offset"
+"title_x_offset" and "title_y_offset" move the title text of the GUI/screen.
+```
+      "title_x_offset": -14,  
+      "title_y_offset": 20  
+```
+
+### "label_offset"
+"label_x_offset" and "label_y_offset" move the label text of the GUI/screen.
+```
+      "label_x_offset": -14,  
+      "label_y_offset": 20  
+```
+
+## "menu_id" target list
+* generic_9x1
+* generic_9x2
+* generic_9x3
+* generic_9x4
+* generic_9x5
+* generic_9x6
+* generic_3x3
+* anvil
+* beacon
+* blast_furnace
+* brewing_stand
+* crafting
+* enchantment
+* furnace
+* grindstone
+* hopper
+* lectern
+* loom
+* merchant
+* shulker_box
+* smithing
+* smoker
+* cartography_table
+* stonecutter
