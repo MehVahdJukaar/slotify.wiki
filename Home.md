@@ -37,29 +37,33 @@ They can be defined either as an integer,
 ```
     "slot_modifiers": [  
       {  
-      "slots": 0,  
-      "x_offset": -20,  
-      "y_offset": 22  
-    }
+        "slots": 0,  
+        "x_offset": -20,  
+        "y_offset": 22  
+      }
 ```
 
 as an array of integers
 ```
-    {  
-      "slots": [1,2,3,4],  
-      "x_offset": 27,  
-      "y_offset": -11  
-    }
+      "slot_modifiers": [  
+      {  
+        "slots": [1,2,3,4],  
+        "x_offset": 27,  
+        "y_offset": -11  
+      }
+    ]
 ```
 or as a string formatted as "[slot]->[slot]".
 ```
-    {
-      "slots": "5->8",  
-      "x_offset": 36,  
-      "y_offset": -1,  
-      "color": "#696969",  
-      "color2": "#tf67hj"  
-    }
+    "slot_modifiers": [  
+      {
+        "slots": "5->8",  
+        "x_offset": 36,  
+        "y_offset": -1,  
+        "color": "#696969",  
+        "color2": "#tf67hj"  
+      }
+    ]
 ```
 The specified slots' locations can be modified using "x_offset" and "y_offset" with an integer.\
 Their hover color can be changed using "color", "color2" and the #hexcode as a string.
@@ -72,4 +76,49 @@ The "special_offsets" currently only includes "player" (the survival inventory p
       "y_offset": 0  
       }  
     }
+```
+
+Sprites are useful for appending further textures in inventories, they use "x", "y" and "z" to determine the position on screen.
+```
+    "sprites": [  
+      {  
+        "x": -102,  
+        "y": -95,  
+        "z": -200,  
+        "width": 204,  
+        "height": 190,  
+        "texture": "assets/modid/textures/gui/container/inventory_frame.png"  
+      }  
+    ]
+```
+"z" determines the layer on which the texture is placed, ranging from -200 to 200. use -200 if items should appear on top of the custom sprite.
+"width" and "height" determine the size of your sprite, it is recommended to use the actual size of your texture to get accurate pixel sizes.
+The texture path is the same as in vanilla, pointing to a .png in your assets/textures folder.
+
+### "widget_modifiers"
+Widget modifiers let you customize buttons such as the 'sign' button in the book and quill screen, they are split into target parameters and modifiers, the former being used to find the button that you want to modify and the latter to modify the button.
+These are used to target the buttons upper left corner, the coordinates are measured in pixels, originating from the center of the screen.
+```
+    "widget_modifiers": [  
+      "target_x": 2,  
+      "target_y": 2  
+    ]
+```
+"target_message" is used to select the specific Button with this label.
+```
+    [  
+      "target_message": "done 
+    ]
+```
+"target_width" is used to specify the size of the targeted button.
+```
+    [  
+      "target_width": 4  
+    ]
+```
+"target_class_name" specifies the targeted button via class names.
+```
+    [  
+      "target_class_name": "Button"   
+    ]
 ```
