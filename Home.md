@@ -1,6 +1,12 @@
 # Welcome to the slotify wiki!
 
-## Example Datapack
+## Getting started
+
+Slofity uses the Resource Pack system. 
+This means that you can add and edit guis by adding simple jsons files in your resource pack.
+The folder where you'll need to place them is ...
+
+Here is an example of a simple gui modifier. Following will be a more in depth explanation
 
 ## JSON Structure
 ### "target_type"
