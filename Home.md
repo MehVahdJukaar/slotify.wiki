@@ -32,7 +32,8 @@ The "target_type" "screen_class" refers to specific screen classes and needs the
 Do note that "screen_title" takes priority when layered with "menu_id"
 
 ### "slot_modifiers"
-Slot modifiers can be used to tweak the position of the specified GUI's slots on screen. The slots numbers are the ones vanilla minecraft assigns each slot, for figuring out which slot has which number, you can use [this website](https://wiki.vg/Inventory)
+Slot modifiers can be used to tweak the position of the specified GUI's slots on screen.  
+The slots numbers are the ones vanilla minecraft assigns each slot, for figuring out which slot has which number, you can use [this website](https://wiki.vg/Inventory)
 
 They can be defined either as an integer,
 ```
