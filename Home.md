@@ -32,7 +32,8 @@ The "target_type" "screen_class" refers to specific screen classes and needs the
 Do note that "screen_title" takes priority when layered with "menu_id"
 
 ### "slot_modifiers"
-Slot modifiers can be used to tweak the position of the specified GUI's slots on screen. The slots numbers are the ones vanilla minecraft assigns each slot, forfiguring out which slot has which number, you can use [this website](https://wiki.vg/Inventory)
+Slot modifiers can be used to tweak the position of the specified GUI's slots on screen. The slots numbers are the ones vanilla minecraft assigns each slot, for figuring out which slot has which number, you can use [this website](https://wiki.vg/Inventory)
+
 They can be defined either as an integer,
 ```
     "slot_modifiers": [  
@@ -65,7 +66,7 @@ or as a string formatted as "[slot]->[slot]".
       }
     ]
 ```
-The specified slots' locations can be modified using "x_offset" and "y_offset" with an integer.\
+The specified slots' locations can be modified using "x_offset" and "y_offset" with an integer.  
 Their hover color can be changed using "color", "color2" and the #hexcode as a string.
 
 The "special_offsets" currently only includes "player" (the survival inventory player model), which can be modified in the same way as slots (excluding color).
@@ -78,6 +79,7 @@ The "special_offsets" currently only includes "player" (the survival inventory p
     }
 ```
 
+### "sprites"
 Sprites are useful for appending further textures in inventories, they use "x", "y" and "z" to determine the position on screen.
 ```
     "sprites": [  
@@ -91,59 +93,37 @@ Sprites are useful for appending further textures in inventories, they use "x", 
       }  
     ]
 ```
-"z" determines the layer on which the texture is placed, ranging from -200 to 200. use -200 if items should appear on top of the custom sprite.
-"width" and "height" determine the size of your sprite, it is recommended to use the actual size of your texture to get accurate pixel sizes.
+"z" determines the layer on which the texture is placed, ranging from -200 to 200. use -200 if items should appear on top of the custom sprite.  
+"width" and "height" determine the size of your sprite, it is recommended to use the actual size of your texture to get accurate pixel sizes.  
 The texture path is the same as in vanilla, pointing to a .png in your assets/textures folder.
 
 ### "widget_modifiers"
 Widget modifiers let you customize buttons such as the 'sign' button in the book and quill screen, they are split into target parameters and modifiers, the former being used to find the button that you want to modify and the latter to modify the button.
+
 These are used to target the buttons upper left corner, the coordinates are measured in pixels, originating from the center of the screen.
 ```
     "widget_modifiers": [  
       {
         "target_x": 2,  
-        "target_y": 2  
+        "target_y": 2,  
+        "target_message": "done",  
+        "target_width": 4,  
+        "target_class_name": "Button",   
       }  
     ]
 ```
-"target_message" is used to select the specific Button with this label.
-```
-    [  
-      {  
-      "target_message": "done 
-      }  
-    ]
-```
-"target_width" is used to specify the size of the targeted button.
-```
-    [  
-      {  
-      "target_width": 4  
-      }  
-    ]
-```
+"target_message" is used to select the specific Button with this label.  
+"target_width" is used to specify the size of the targeted button.  
 "target_class_name" specifies the targeted button via class names.
-```
-    [  
-      {  
-      "target_class_name": "Button"   
-      }  
-    ]
-```
-"x_offset" and "y_offset" are used to offset the targeted button like slots.
-```
-    [  
-      {  
-      "x_offset": 5,  
-      "y_offset": 4  
-      }   
-    ]
-```
+
+"x_offset" and "y_offset" are used to offset the targeted button like slots.  
 "width_increment" modifies the width of the targeted button.
 ```
     [  
       {  
-      "width_increment": 4  
+        "x_offset": 5,  
+        "y_offset": 4  
+        "width_increment": 4
       }   
     ]
 ```
