@@ -23,3 +23,14 @@ When using "screen_title" as your "target_type" you can either use translation s
     "target_type": "screen_title",  
     "target": "container.enderchest"
 ```
+
+The "target_type" "screen_class" refers to specific screen classes and needs the screen class name as the "target".
+```
+    "target_type": "screen_class",  
+    "target": "net.minecraft.client.gui.screen.inventory.SignEditScreen"
+```
+Do note that "screen_title" takes priority when layered with "menu_id"
+
+###"slot_modifiers"
+Slot modifiers can be used to tweak the position of the specified GUI's slots on screen.
+   
