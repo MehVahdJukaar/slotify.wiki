@@ -8,6 +8,30 @@ The folder where you'll need to place them is
 `yourpackid/assets/slotify/gui_modifiers`
 
 Here is an example of a simple gui modifier. Following will be a more in depth explanation
+```
+{  
+  "target_type": "menu_id",  
+    "target": "generic_9x3",  
+    "slot_modifiers": [  
+    {  
+      "slots": "27->62",  
+      "x_offset": 0,  
+      "y_offset": 7  
+    }  
+  ],  
+    "sprites": [  
+    {  
+      "x": -8,  
+      "y": -8,  
+      "z": -500,  
+      "width": 16,  
+      "height": 16,  
+      "texture": "textures/block/stone.png"  
+    }  
+  ]  
+}
+```
+This is a simple gui modifier for the normal chest. It places a 16x16 sprite of the minecraft stone texture in the middle of the screen, as well as offsetting the entire player inventory by 7 pixels to the bottom.
 
 ## JSON Structure
 ### "target_type"
