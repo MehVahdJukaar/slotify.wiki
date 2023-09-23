@@ -3,7 +3,7 @@
 ## Getting started
 
 Slofity uses the Resource Pack system. 
-This means that you can add and edit guis by adding simple jsons files in your resource pack.
+This means that you can add and edit guis by adding simple .json files in your resource pack.
 The folder where you'll need to place them is 
 `yourpackid/assets/slotify/gui_modifiers`
 
