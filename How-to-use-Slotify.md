@@ -33,6 +33,8 @@ Here is an example of a simple gui modifier. Following will be a more in depth e
 ```
 This is a simple gui modifier for the normal chest. It places a 16x16 sprite of the minecraft stone texture in the middle of the screen, as well as offsetting the entire player inventory by 7 pixels to the bottom.
 
+**IMPORTANT:** You can only target on GUI per .json file.
+
 ## JSON Structure
 ### "target_type"
 The "target_type" can either be "menu_class", "menu_id", "screen_title" or "screen_class", depending on which GUI you want to modify. The latter two do not support slot modifications.
