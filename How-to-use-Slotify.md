@@ -8,7 +8,7 @@ The folder where you'll need to place them is
 `yourpackid/assets/slotify/gui_modifiers`
 
 Here is an example of a simple gui modifier. Following will be a more in depth explanation
-```
+```json
 {  
   "target_type": "menu_id",  
     "target": "generic_9x3",  
@@ -40,25 +40,25 @@ This is a simple gui modifier for the normal chest. It places a 16x16 sprite of 
 The "target_type" can either be "menu_class", "menu_id", "screen_title" or "screen_class", depending on which GUI you want to modify. The latter two do not support slot modifications.
 
 The "target" defines which GUI is being targeted, when "menu_class" is the target type, you will need an obfuscated class path.
-```
+```json
     "target_type": "menu_class",  
     "target": "net.minecraft.class_1723"
 ```
 
 If the "target_type" is set to "menu_id", you will need to use one of the predefined GUI names as the "target", the full list can be found [further down](https://github.com/MehVahdJukaar/slotify/wiki#menu_id-target-list).
-```
+```json
     "target_type": "menu_id",  
     "target": "generic_9x6"
 ```
 
 When using "screen_title" as your "target_type" you can either use translation strings or the screen name shown ingame as the "target".
-```
+```json
     "target_type": "screen_title",  
     "target": "container.enderchest"
 ```
 
 The "target_type" "screen_class" refers to specific screen classes and needs the screen class name as the "target".
-```
+```json
     "target_type": "screen_class",  
     "target": "net.minecraft.client.gui.screen.inventory.SignEditScreen"
 ```
@@ -69,7 +69,7 @@ Slot modifiers can be used to tweak the position of the specified GUI's slots on
 The slot numbers are the ones are assigned to each slot, for figuring out which slot has which number, you can use [this website](https://wiki.vg/Inventory)
 
 They can be defined either as an integer,
-```
+```json
     "slot_modifiers": [  
       {  
         "slots": 0,  
@@ -80,7 +80,7 @@ They can be defined either as an integer,
 ```
 
 as an array of integers
-```
+```json
       "slot_modifiers": [  
         {  
           "slots": [1,2,3,4],  
@@ -90,7 +90,7 @@ as an array of integers
       ]
 ```
 or as a string formatted as "[slot]->[slot]".
-```
+```json
     "slot_modifiers": [  
         {
           "slots": "5->8",  
@@ -105,7 +105,7 @@ The specified slots' locations can be modified using "x_offset" and "y_offset" w
 Their hover color can be changed using "color", "color2" and the #hexcode as a string.
 
 The "special_offsets" currently only includes "player" (the survival inventory player model), which can be modified in the same way as slots (excluding color).
-```
+```json
     "special_offsets": {  
     "player": {  
       "x_offset": 35,  
@@ -116,7 +116,7 @@ The "special_offsets" currently only includes "player" (the survival inventory p
 
 ### "sprites"
 Sprites are useful for appending further textures in inventories, they use "x", "y" and "z" to determine the position on screen.
-```
+```json
     "sprites": [  
       {  
         "x": -102,  
@@ -136,7 +136,7 @@ The texture path is the same as in vanilla, pointing to a .png in your assets/te
 Widget modifiers let you customize buttons such as the 'sign' button in the book and quill screen, they are split into target parameters and modifiers, the former being used to find the button that you want to modify and the latter to modify the button.
 
 These are used to target the buttons upper left corner, the coordinates are measured in pixels, originating from the center of the screen.
-```
+```json
     "widget_modifiers": [  
       {
         "target_x": 2,  
